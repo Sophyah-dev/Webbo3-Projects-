@@ -2,7 +2,7 @@
 
 # Project Documentation 
 
-## Project Topic: Medicare Pharma Store sales Data Cleaning 
+## Project Topic: Medicare Pharma Store sales : Data Quality Assessment 
 
 ### Project Overview
 
