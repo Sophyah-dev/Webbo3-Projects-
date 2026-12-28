@@ -108,8 +108,6 @@ Microsoft Excel
 - Documentation and Reporting
 - Attention to Detail
 
-### Raw Data
-
 
 ### Documentation
 <img width="1276" height="663" alt="image" src="https://github.com/user-attachments/assets/a4f41460-947b-4ac6-af0d-af90e28f34e6" />
