@@ -27,7 +27,7 @@ I worked as a Product Analyst, focusing on product records, product-name consist
 ### Dataset Description
 
 The dataset contains pharmaceutical sales records for September 2026 across five branches of Medicare Pharma Ltd.
-It consists of  162 records and 9 columns.
+It consists of  161 records and 9 columns.
 
 
 - Sale_ID : Unique identifier for each sales record
