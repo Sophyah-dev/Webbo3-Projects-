@@ -54,19 +54,19 @@ It consists of  161 records and 9 columns.
 
 The product assessment followed these steps:
 
-1. Product Identification: 
+1. **Product Identification:** 
 Examined the dataset to identify unique product names and their associated categories.
 
-2. Product Name Assessment: 
+2. **Product Name Assessment:** 
 Reviewed product names to identify spelling errors, naming variations and inconsistencies.
 
-3. Product Category Assessment: 
+3. **Product Category Assessment:** 
 Checked category entries to identify missing values, inconsistent capitalization and variations in category naming.
 
-4. Issue Documentation: 
+4. **Issue Documentation:**
 Recorded identified product-related discrepancies along side their corresponding Sales ID to maintain traceability.
 
-5. Observation Reporting: 
+5. **Observation Reporting:** 
 Documented Findings to support the team's overall data quality assessment.
 
 
@@ -102,7 +102,7 @@ Microsoft Excel
 - Data Inspection
 - Data Quality Assessment
 - Data Validation
-- Data Standardization Assessment
+- Data Standardisation Assessment
 - Microsoft Excel
 - Documentation and Reporting
 - Attention to Detail
