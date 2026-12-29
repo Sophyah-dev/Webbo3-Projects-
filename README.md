@@ -30,23 +30,23 @@ The dataset contains pharmaceutical sales records for September 2026 across five
 It consists of  161 records and 9 columns.
 
 
-- Sale_ID :Unique identifier for each sales record.
+- Sale_ID: Unique identifier for each sales record.
 
-- Sale_Date :Date the sale occurred.
+- Sale_Date: Date the sale occurred.
 
-- Branch :Location where the sale was recorded.
+- Branch: Location where the sale was recorded.
 
-- Product_Name :Name of the pharmaceutical product sold.
+- Product_Name: Name of the pharmaceutical product sold.
 
-- Product_Category :Category assigned to the product.
+- Product_Category: Category assigned to the product.
 
-- Quantity :Number of units sold.
+- Quantity: Number of units sold.
 
-- Unit_Price :Price per unit of the product.
+- Unit_Price: Price per unit of the product.
 
-- Customer_Type : Classification of the customer
+- Customer_Type: Classification of the customer.
 
-- Payment_Method : Method used to complete the transaction
+- Payment_Method: Method used to complete the transaction.
 
 
 
@@ -64,7 +64,7 @@ Reviewed product names to identify spelling errors, naming variations and incons
 Checked category entries to identify missing values, inconsistent capitalization and variations in category naming.
 
 4. Issue Documentation : 
-Recorded identified product related discrepancies along side their corresponding Sales ID to maintain traceability.
+Recorded identified product-related discrepancies along side their corresponding Sales ID to maintain traceability.
 
 5. Observation Reporting : 
 Documented Findings to support the team's overall data quality assessment.
@@ -75,12 +75,11 @@ Documented Findings to support the team's overall data quality assessment.
 
 The product assessment revealed the following data quality issues:
 
-- Spelling inconsistencies in product names such as variations in the spelling of Amoxicillin, Vitamin C, Paracetamol .
+- Spelling inconsistencies in product names such as variations in the spelling of Amoxicillin, Vitamin C, Paracetamol.
 
 - Variations in product naming conventions.
 
-- Inconsistent capitalization of product 
-categories.
+- Inconsistent capitalization of product categories.
 
 - Missing product-category entries.
 
