@@ -2,7 +2,7 @@
 
 # Project Documentation 
 
-## Project Topic: Medicare Pharma Store sales : Data Quality Assessment 
+## Project Topic: Medicare Pharma Ltd: Sales Data Quality Assessment 
 
 ### Project Overview
 
@@ -64,7 +64,7 @@ Reviewed product names to identify spelling errors, naming variations and incons
 Checked category entries to identify missing values, inconsistent capitalization and variations in category naming.
 
 4. Issue Documentation : 
-Recorded identified product related discrepancies for review and further assessment.
+Recorded identified product related discrepancies along side their corresponding Sales ID to maintain traceability.
 
 5. Observation Reporting : 
 Documented Findings to support the team's overall data quality assessment.
@@ -75,7 +75,7 @@ Documented Findings to support the team's overall data quality assessment.
 
 The product assessment revealed the following data quality issues:
 
-- Spelling inconsistencies in product names.
+- Spelling inconsistencies in product names such as variations in the spelling of Amoxicillin, Vitamin C, Paracetamol .
 
 - Variations in product naming conventions.
 
@@ -109,6 +109,10 @@ Microsoft Excel
 - Attention to Detail
 
 
+### Conclusion
+
+Through this assessment, I identified inconsistencies in product names and categories that needed attention. Documenting these issues gave me a better understanding of the dataset's quality and highlighted areas that needed to be addressed before further analysis.
+
 ### Excel Screenshots
 
 ### Raw Data 
@@ -121,6 +125,9 @@ Microsoft Excel
 
 
 ### Data Quality Assessment Log
+
+<img width="1306" height="643" alt="Cleaning_Log" src="https://github.com/user-attachments/assets/c9bc8412-2bc5-49a1-9d14-4e9d4b9eae8c" />
+
 
 
 
