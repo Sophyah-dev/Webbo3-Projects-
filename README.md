@@ -7,8 +7,8 @@
 ### Project Overview
 
 This project focuses on exploring and preparing sales data for Medicare Pharma Ltd, a pharmaceutical company operating across five branches: Lagos, Abuja, Port Harcourt, Ibadan and Kano.
+Using the company's September 2026 sales dataset, I examined its structure, assessed data quality and identified inconsistencies that could affect the accuracy and reliability of subsequent analysis.
 
-This project involves examining and preparing the company's September 2026 sales dataset to understand its structure, assess data quality and identify inconsistencies that could affect the reliability of subsequent analysis.
 
 ### Role
 I worked as a Product Analyst, focusing on product records, product-name consistency and product-category classifications.
@@ -55,19 +55,19 @@ It consists of  161 records and 9 columns.
 The product assessment followed these steps:
 
 1. Product Identification : 
-Examined the dataset to identify unique product names and product category
+Examined the dataset to identify unique product names and their associated categories.
 
 2. Product Name Assessment : 
-Reviewed product names to identify spelling errors, variations and inconsistencies.
+Reviewed product names to identify spelling errors, naming variations and inconsistencies.
 
 3. Product Category Assessment : 
-Examined product-category entries to identify missing values, inconsistent capitalization and variations in category naming.
+Checked category entries to identify missing values, inconsistent capitalization and variations in category naming.
 
 4. Issue Documentation : 
-Recorded identified discrepancies alongside their corresponding Sale IDs to maintain traceability.
+Recorded identified product related discrepancies for review and further assessment.
 
 5. Observation Reporting : 
-Documented the identified issues to support the team's overall data quality assessment.
+Documented Findings to support the team's overall data quality assessment.
 
 
 
@@ -109,8 +109,21 @@ Microsoft Excel
 - Attention to Detail
 
 
-### Documentation
-<img width="1276" height="663" alt="image" src="https://github.com/user-attachments/assets/a4f41460-947b-4ac6-af0d-af90e28f34e6" />
+### Excel Screenshots
+
+### Raw Data 
+
+<img width="905" height="669" alt="med 28" src="https://github.com/user-attachments/assets/45f2bc8b-7756-4247-b69d-0c8240742417" />
+
+### Unique Products
+
+<img width="537" height="656" alt="MED 29" src="https://github.com/user-attachments/assets/b976346f-f6f2-44e9-a70e-f60efe109483" />
+
+
+### Data Quality Assessment Log
+
+
+
 
 
 
