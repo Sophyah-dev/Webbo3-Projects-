@@ -117,7 +117,7 @@ Through this assessment, I identified inconsistencies in product names and categ
 
 ### Raw Data 
 
-![Raw Sales Data](<img width="905" height="669" alt="med 28" src="https://github.com/user-attachments/assets/45f2bc8b-7756-4247-b69d-0c8240742417" />)
+<img width="905" height="669" alt="med 28" src="https://github.com/user-attachments/assets/45f2bc8b-7756-4247-b69d-0c8240742417" />
 
 ### Unique Products
 
