@@ -30,19 +30,19 @@ The dataset contains pharmaceutical sales records for September 2026 across five
 It consists of  161 records and 9 columns.
 
 
-- Sale_ID : Unique identifier for each sales record
+- Sale_ID :Unique identifier for each sales record.
 
-- Sale_Date : Date the sale occurred
+- Sale_Date :Date the sale occurred.
 
-- Branch : Location where the sale was recorded
+- Branch :Location where the sale was recorded.
 
-- Product_Name : Name of the pharmaceutical product sold
+- Product_Name :Name of the pharmaceutical product sold.
 
-- Product_Category : Category assigned to the product
+- Product_Category :Category assigned to the product.
 
-- Quantity : Number of units sold
+- Quantity :Number of units sold.
 
-- Unit_Price : Price per unit of the product
+- Unit_Price :Price per unit of the product.
 
 - Customer_Type : Classification of the customer
 
