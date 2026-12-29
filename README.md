@@ -102,7 +102,7 @@ Microsoft Excel
 - Data Inspection
 - Data Quality Assessment
 - Data Validation
-- Data Standardisation Assessment
+- Data Standardization Assessment
 - Microsoft Excel
 - Documentation and Reporting
 - Attention to Detail
@@ -114,18 +114,18 @@ Through this assessment, I identified inconsistencies in product names and categ
 
 ### Excel Screenshots
 
-### Raw Data 
+### Raw Sales Data 
 
-<img width="905" height="669" alt="med 28" src="https://github.com/user-attachments/assets/45f2bc8b-7756-4247-b69d-0c8240742417" />
+<img width="905" height="669" alt="Raw Sales Data" src="https://github.com/user-attachments/assets/45f2bc8b-7756-4247-b69d-0c8240742417" />
 
-### Unique Products
+### Unique Products Names 
 
-<img width="537" height="656" alt="MED 29" src="https://github.com/user-attachments/assets/b976346f-f6f2-44e9-a70e-f60efe109483" />
+<img width="537" height="656" alt="Unique products Records" src="https://github.com/user-attachments/assets/b976346f-f6f2-44e9-a70e-f60efe109483" />
 
 
 ### Data Quality Assessment Log
 
-<img width="1306" height="643" alt="Cleaning_Log" src="https://github.com/user-attachments/assets/c9bc8412-2bc5-49a1-9d14-4e9d4b9eae8c" />
+<img width="1306" height="643" alt="Assessment Log" src="https://github.com/user-attachments/assets/c9bc8412-2bc5-49a1-9d14-4e9d4b9eae8c" />
 
 
 
